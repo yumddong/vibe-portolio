@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUMMER VIBE 2024 - 여름 신상품 컬렉션</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 상단 알림바 -->
+    <div class="top-banner">
+        <div class="banner-content">
+            <span>🌊 SUMMER SALE</span>
+            <span>전 상품 최대 50% 할인 + 무료 배송!</span>
+            <span>한정 기간 특가</span>
+        </div>
+    </div>
+
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>SUMMER <span>VIBE</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">홈</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#new-arrival" class="nav-link">신상품</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#categories" class="nav-link">카테고리</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#promotion" class="nav-link">특가</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#lookbook" class="nav-link">룩북</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 히어로 섹션 -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">NEW COLLECTION</div>
+                <h1 class="hero-title">SUMMER <span>2024</span></h1>
+                <h2 class="hero-subtitle">여름의 열기를 담은<br>시원하고 스타일리시한 컬렉션</h2>
+                <p class="hero-description">
+                    트렌디한 디자인과 편안한 소재의 완벽한 조합<br>
+                    올여름을 특별하게 만들어 줄 신상품들을 만나보세요
+                </p>
+                <div class="hero-buttons">
+                    <a href="#new-arrival" class="btn btn-primary">신상품 보기</a>
+                    <a href="#promotion" class="btn btn-secondary">특가 혜택</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-truck"></i>
+                        <span>무료 배송</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-undo"></i>
+                        <span>30일 교환</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>품질 보증</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-sun"></i>
+                        <span>SUMMER VIBE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 신상품 섹션 -->
+    <section id="new-arrival" class="new-arrival">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">NEW ARRIVAL</h2>
+                <p class="section-subtitle">이번 주 가장 핫한 신상품</p>
+            </div>
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">전체</button>
+                <button class="filter-btn" data-filter="top">상의</button>
+                <button class="filter-btn" data-filter="bottom">하의</button>
+                <button class="filter-btn" data-filter="dress">드레스</button>
+                <button class="filter-btn" data-filter="acc">액세서리</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-category="top">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">시원한 린넨 셔츠</h3>
+                        <p class="product-desc">여름 필수 아이템</p>
+                        <div class="product-price">
+                            <span class="original-price">₩59,000</span>
+                            <span class="sale-price">₩39,900</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background: #ffffff;"></span>
+                            <span class="color-dot" style="background: #87CEEB;"></span>
+                            <span class="color-dot" style="background: #F0E68C;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dress">
+                    <div class="product-badge">HOT</div>
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-female"></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">플라워 미니 드레스</h3>
+                        <p class="product-desc">로맨틱한 여름 스타일</p>
+                        <div class="product-price">
+                            <span class="original-price">₩89,000</span>
+                            <span class="sale-price">₩59,900</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background: #FFB6C1;"></span>
+                            <span class="color-dot" style="background: #FFA07A;"></span>
+                            <span class="color-dot" style="background: #98FB98;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bottom">
+                    <div class="product-badge">SALE</div>
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-socks"></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">데님 숏츠</h3>
+                        <p class="product-desc">캐주얼한 데일리룩</p>
+                        <div class="product-price">
+                            <span class="original-price">₩49,000</span>
+                            <span class="sale-price">₩29,900</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background: #4169E1;"></span>
+                            <span class="color-dot" style="background: #87CEEB;"></span>
+                            <span class="color-dot" style="background: #F0F8FF;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="top">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">스트라이프 티셔츠</h3>
+                        <p class="product-desc">클래식한 해양 스타일</p>
+                        <div class="product-price">
+                            <span class="original-price">₩35,000</span>
+                            <span class="sale-price">₩24,900</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background: #FFFFFF;"></span>
+                            <span class="color-dot" style="background: #4169E1;"></span>
+                            <span class="color-dot" style="background: #FF0000;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 카테고리 섹션 -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">SHOP BY CATEGORY</h2>
+                <p class="section-subtitle">스타일별로 쇼핑하기</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-placeholder">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>상의</h3>
+                        <p>티셔츠, 셔츠, 블라우스</p>
+                        <a href="#" class="category-link">쇼핑하기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-placeholder">
+                            <i class="fas fa-socks"></i>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>하의</h3>
+                        <p>팬츠, 스커트, 숏츠</p>
+                        <a href="#" class="category-link">쇼핑하기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-placeholder">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>원피스</h3>
+                        <p>미니, 미디, 맥시 드레스</p>
+                        <a href="#" class="category-link">쇼핑하기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-placeholder">
+                            <i class="fas fa-hat-cowboy"></i>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>액세서리</h3>
+                        <p>모자, 가방, 신발</p>
+                        <a href="#" class="category-link">쇼핑하기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로모션 섹션 -->
+    <section id="promotion" class="promotion">
+        <div class="container">
+            <div class="promotion-content">
+                <div class="promotion-text">
+                    <div class="promotion-badge">LIMITED TIME</div>
+                    <h2>SUMMER MEGA SALE</h2>
+                    <p>최대 50% 할인 혜택을 놓치지 마세요!</p>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">일</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">시</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">분</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">초</span>
+                        </div>
+                    </div>
+                    <a href="#new-arrival" class="btn btn-primary">지금 쇼핑하기</a>
+                </div>
+                <div class="promotion-visual">
+                    <div class="promotion-image">
+                        <div class="promotion-placeholder">
+                            <i class="fas fa-percentage"></i>
+                            <span>50% OFF</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 룩북 섹션 -->
+    <section id="lookbook" class="lookbook">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">SUMMER LOOKBOOK</h2>
+                <p class="section-subtitle">스타일리시한 여름 코디</p>
+            </div>
+            <div class="lookbook-grid">
+                <div class="lookbook-item">
+                    <div class="lookbook-image">
+                        <div class="lookbook-placeholder">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <div class="lookbook-overlay">
+                            <h3>비치 룩</h3>
+                            <p>시원한 해변 스타일</p>
+                            <button class="btn btn-outline">스타일 보기</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lookbook-item">
+                    <div class="lookbook-image">
+                        <div class="lookbook-placeholder">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <div class="lookbook-overlay">
+                            <h3>시티 룩</h3>
+                            <p>도시적인 캐주얼</p>
+                            <button class="btn btn-outline">스타일 보기</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lookbook-item">
+                    <div class="lookbook-image">
+                        <div class="lookbook-placeholder">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <div class="lookbook-overlay">
+                            <h3>내추럴 룩</h3>
+                            <p>자연친화적 스타일</p>
+                            <button class="btn btn-outline">스타일 보기</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 뉴스레터 섹션 -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>SUMMER UPDATES</h2>
+                    <p>신상품과 특가 혜택을 가장 먼저 만나보세요</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="이메일 주소를 입력하세요" required>
+                    <button type="submit" class="btn btn-primary">구독하기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SUMMER VIBE</h3>
+                    <p>여름의 열기를 담은 패션 브랜드</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>쇼핑</h4>
+                    <ul>
+                        <li><a href="#">신상품</a></li>
+                        <li><a href="#">베스트셀러</a></li>
+                        <li><a href="#">세일</a></li>
+                        <li><a href="#">룩북</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>고객 서비스</h4>
+                    <ul>
+                        <li><a href="#">배송 정보</a></li>
+                        <li><a href="#">교환 및 반품</a></li>
+                        <li><a href="#">사이즈 가이드</a></li>
+                        <li><a href="#">자주 묻는 질문</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>연락처</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 02-1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@summervibe.com</li>
+                        <li><i class="fas fa-clock"></i> 평일 10:00 - 18:00</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 서울시 강남구</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SUMMER VIBE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
