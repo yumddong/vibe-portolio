@@ -164,8 +164,9 @@ section {
     font-size: 3.5rem;
     font-weight: 700;
     margin-bottom: 1rem;
-    line-height: 1.2;
+    line-height: 1.4;
     animation: fadeInUp 1s ease;
+    white-space: pre-line;
 }
 
 .hero-subtitle {
